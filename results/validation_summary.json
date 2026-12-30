@@ -1,0 +1,27 @@
+{
+  "input_rows": 49211,
+  "eligible_sessions": 49211,
+  "eligible_users": 5998,
+  "cancellation_events_before_exclusions": 610,
+  "users_with_nonzero_cancellation_rate": 595,
+  "assigned_users": 5998,
+  "unique_assigned_users": 5998,
+  "segments": 5,
+  "missing_assignments": 0,
+  "duplicate_assignments": 0,
+  "metric_nonmissing_user_counts": {
+    "pct_flight_discount": 5998,
+    "pct_hotel_discount": 5998,
+    "ads_per_km": 5045,
+    "avg_checked_bags": 5045,
+    "avg_seats": 5045,
+    "long_haul_share": 5045,
+    "cancel_rate": 5998,
+    "avg_lead_days": 5045,
+    "flights_cnt": 5998,
+    "avg_nights": 5321,
+    "hotels_cnt": 5998,
+    "bundle_rate": 5998,
+    "has_children": 5998
+  }
+}
