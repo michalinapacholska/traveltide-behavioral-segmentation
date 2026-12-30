@@ -1,0 +1,12 @@
+# Keep row-level data, private credentials and runtime caches out of the repo.
+data/
+*.env
+.env*
+*.db
+*.sqlite*
+__pycache__/
+.venv/
+*.twbx
+*.hyper
+*.csv
+!results/*.csv
